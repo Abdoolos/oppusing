@@ -10,7 +10,7 @@ export default function About() {
           <div className="w-full lg:w-1/2 lg:my-10 lg:py-10">
             <div className="about-start p-8 lg:p-12" style={{ backgroundColor: "#1B3A5C" }}>
               <h1 className="text-3xl lg:text-4xl font-bold mb-4" style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif", color: "var(--accent)", letterSpacing: "0.02em" }}>
-                Velkommen til Painter
+                Velkommen til Oppusing Team
               </h1>
               <p style={{ color: "#FFFFFF", lineHeight: 1.8, textShadow: "0 2px 6px rgba(0,0,0,0.7)" }}>
                 Vi er et profesjonelt malerfirma med lang erfaring innen innendørs og utendørs maling. Vårt dedikerte team leverer resultater av høyeste kvalitet, og vi er stolte av å forvandle hjem og næringsbygg med farger som varer.
