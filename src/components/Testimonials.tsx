@@ -33,16 +33,16 @@ export default function Testimonials({ margin = "90px 0" }: TestimonialsProps) {
   const t = testimonials[current];
 
   return (
-    <div className="bg-testimonial py-12 lg:py-20" style={{ backgroundColor: "var(--primary)", margin }}>
+    <div className="bg-testimonial py-12 lg:py-20" style={{ backgroundColor: "#1B3A5C", margin }}>
       <div className="max-w-[1140px] mx-auto px-4 py-8">
         <div className="flex justify-end">
           <div className="w-full lg:w-1/2">
-            <h1 className="text-3xl lg:text-4xl font-bold mb-6" style={{ fontFamily: "'Roboto Condensed', sans-serif" }}>
+            <h1 className="text-3xl lg:text-4xl font-bold mb-6" style={{ fontFamily: "'Roboto Condensed', sans-serif", color: "#FFFFFF" }}>
               Tilbakemeldinger
             </h1>
             <div>
-              <p className="text-lg font-normal" style={{ color: "var(--dark)" }}>
-                <FaQuoteLeft className="inline mr-3" style={{ color: "var(--secondary)" }} />
+              <p className="text-lg font-normal" style={{ color: "rgba(255,255,255,0.9)", textShadow: "0 1px 3px rgba(0,0,0,0.4)" }}>
+                <FaQuoteLeft className="inline mr-3" style={{ color: "var(--accent)" }} />
                 {t.text}
               </p>
               <div className="flex items-center mt-4">
@@ -52,11 +52,11 @@ export default function Testimonials({ margin = "90px 0" }: TestimonialsProps) {
                   width={60}
                   height={60}
                   className="p-0.5"
-                  style={{ backgroundColor: "var(--secondary)" }}
+                  style={{ backgroundColor: "var(--accent)" }}
                 />
                 <div className="pl-3">
-                  <h3 className="text-xl font-bold">{t.name}</h3>
-                  <span className="uppercase text-sm">{t.role}</span>
+                  <h3 className="text-xl font-bold" style={{ color: "#FFFFFF" }}>{t.name}</h3>
+                  <span className="uppercase text-sm" style={{ color: "rgba(255,255,255,0.7)" }}>{t.role}</span>
                 </div>
               </div>
             </div>

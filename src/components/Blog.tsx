@@ -40,12 +40,12 @@ export default function Blog() {
           <h1 className="text-3xl lg:text-4xl font-bold" style={{ fontFamily: "'Roboto Condensed', sans-serif" }}>
             Siste artikler fra malebloggen
           </h1>
-          <hr className="w-1/4 mx-auto mt-3 border-2" style={{ borderColor: "var(--secondary)", opacity: 1 }} />
+          <hr className="w-1/4 mx-auto mt-3 border-2" style={{ borderColor: "var(--accent)", opacity: 1 }} />
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-4">
           {blogPosts.map((post, i) => (
             <div key={i}>
-              <div style={{ backgroundColor: "var(--primary)" }}>
+              <div style={{ backgroundColor: "var(--secondary)" }}>
                 <Image
                   src={post.image}
                   alt={post.title}
@@ -56,9 +56,9 @@ export default function Blog() {
                 <div className="flex items-center">
                   <div
                     className="mt-n4 flex flex-col flex-shrink-0 justify-center text-center mr-4"
-                    style={{ width: "60px", height: "100px", backgroundColor: "var(--secondary)" }}
+                    style={{ width: "60px", height: "100px", backgroundColor: "var(--accent)" }}
                   >
-                    <FaCalendarAlt className="mx-auto mb-2" style={{ color: "var(--primary)" }} />
+                    <FaCalendarAlt className="mx-auto mb-2" style={{ color: "#FFFFFF" }} />
                     <p className="m-0 text-white text-sm">{post.date}</p>
                     <small className="text-white text-xs">{post.year}</small>
                   </div>
@@ -66,7 +66,7 @@ export default function Blog() {
                     {post.title}
                   </Link>
                 </div>
-                <div className="flex justify-between items-center p-4" style={{ borderTop: "1px solid var(--secondary)" }}>
+                <div className="flex justify-between items-center p-4" style={{ borderTop: "1px solid var(--accent)" }}>
                   <div className="flex items-center">
                     <Image
                       src="/img/user.jpg"
@@ -79,11 +79,11 @@ export default function Blog() {
                   </div>
                   <div className="flex items-center text-sm">
                     <small className="ml-3">
-                      <FaEye className="inline mr-1" style={{ color: "var(--secondary)" }} />
+                      <FaEye className="inline mr-1" style={{ color: "var(--accent)" }} />
                       {post.views}
                     </small>
                     <small className="ml-3">
-                      <FaComment className="inline mr-1" style={{ color: "var(--secondary)" }} />
+                      <FaComment className="inline mr-1" style={{ color: "var(--accent)" }} />
                       {post.comments}
                     </small>
                   </div>

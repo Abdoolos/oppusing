@@ -48,13 +48,13 @@ export default function Navbar() {
   return (
     <nav
       className={`flex flex-wrap items-center justify-between px-5 py-3 lg:py-0 shadow-sm ${isSticky ? "fixed top-0 left-0 right-0 z-50" : ""}`}
-      style={{ backgroundColor: "var(--dark)" }}
+      style={{ backgroundColor: "var(--primary)" }}
     >
       <Link href="/" className="p-0 no-underline flex items-center gap-3">
         <div
           className="w-[36px] h-[36px] sm:w-[42px] sm:h-[42px]"
           style={{
-            backgroundColor: "var(--secondary)",
+            backgroundColor: "var(--accent)",
             WebkitMaskImage: "url(/img/paintbrush.png)",
             WebkitMaskSize: "contain",
             WebkitMaskRepeat: "no-repeat",
@@ -71,7 +71,7 @@ export default function Navbar() {
             style={{
               fontFamily: "var(--font-playfair), 'Playfair Display', serif",
               fontWeight: 800,
-              color: "var(--secondary)",
+              color: "var(--accent)",
               letterSpacing: "0.06em",
             }}
           >
@@ -82,7 +82,7 @@ export default function Navbar() {
             style={{
               fontFamily: "'Roboto', sans-serif",
               fontWeight: 400,
-              color: "var(--primary)",
+              color: "var(--light)",
               marginTop: "2px",
             }}
           >
@@ -101,7 +101,7 @@ export default function Navbar() {
       </button>
 
       <div className={`${isOpen ? "block" : "hidden"} w-full lg:flex lg:w-auto lg:items-center`}>
-        <div className="flex flex-col lg:flex-row lg:ml-auto lg:py-0 lg:pr-4" style={{ borderRight: "5px solid var(--primary)" }}>
+        <div className="flex flex-col lg:flex-row lg:ml-auto lg:py-0 lg:pr-4" style={{ borderRight: "5px solid var(--accent)" }}>
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -154,9 +154,9 @@ export default function Navbar() {
         </div>
 
         <div className="hidden lg:flex items-center pl-4">
-          <FaMobileAlt className="text-3xl mr-3" style={{ color: "var(--secondary)" }} />
+          <FaMobileAlt className="text-3xl mr-3" style={{ color: "var(--accent)" }} />
           <div>
-            <h5 className="text-sm mb-1" style={{ color: "var(--primary)" }}>Ring nå</h5>
+            <h5 className="text-sm mb-1" style={{ color: "var(--light)" }}>Ring nå</h5>
             <h6 className="text-sm m-0 text-gray-200">+47 123 45 678</h6>
           </div>
         </div>

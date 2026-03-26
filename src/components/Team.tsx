@@ -12,9 +12,7 @@ interface TeamProps {
 }
 
 const defaultMembers: TeamMember[] = [
-  { name: "Erik Hansen", role: "Daglig leder", image: "/img/team-1.jpg" },
-  { name: "Maria Olsen", role: "Prosjektleder", image: "/img/team-2.jpg" },
-  { name: "Lars Berg", role: "Seniormaler", image: "/img/team-3.jpg" },
+  { name: "Giant", role: "Daglig Leder", image: "/img/team-1.jpg" },
 ];
 
 export default function Team({ members = defaultMembers }: TeamProps) {
@@ -25,9 +23,9 @@ export default function Team({ members = defaultMembers }: TeamProps) {
           <h1 className="text-3xl lg:text-4xl font-bold" style={{ fontFamily: "'Roboto Condensed', sans-serif" }}>
             Vårt dedikerte team
           </h1>
-          <hr className="w-1/4 mx-auto mt-3 border-2" style={{ borderColor: "var(--secondary)", opacity: 1 }} />
+          <hr className="w-1/4 mx-auto mt-3 border-2" style={{ borderColor: "var(--accent)", opacity: 1 }} />
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 gap-4 max-w-sm mx-auto">
           {members.map((member, i) => (
             <div key={i}>
               <div className="team-item">

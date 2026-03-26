@@ -16,7 +16,7 @@ export default function Contact() {
           <h1 className="text-3xl lg:text-4xl font-bold" style={{ fontFamily: "'Roboto Condensed', sans-serif" }}>
             Ta gjerne kontakt med oss
           </h1>
-          <hr className="w-1/4 mx-auto mt-3 border-2" style={{ borderColor: "var(--secondary)", opacity: 1 }} />
+          <hr className="w-1/4 mx-auto mt-3 border-2" style={{ borderColor: "var(--accent)", opacity: 1 }} />
         </div>
 
         {/* Contact Cards */}
@@ -51,7 +51,7 @@ export default function Contact() {
         {/* Contact Form */}
         <div className="flex justify-center" style={{ marginTop: "-200px", position: "relative", zIndex: 1 }}>
           <div className="w-full lg:w-2/3">
-            <div className="p-8 lg:p-12 m-4 mb-0" style={{ backgroundColor: "var(--primary)" }}>
+            <div className="p-8 lg:p-12 m-4 mb-0" style={{ backgroundColor: "var(--secondary)" }}>
               <form>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <input

@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 
-const BRAND_COLOR = "#B07C4F";
+const BRAND_COLOR = "#1B3A5C";
 
 export default function Hero() {
   const heroRef = useRef<HTMLDivElement>(null);

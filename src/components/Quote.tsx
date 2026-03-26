@@ -2,7 +2,7 @@
 
 export default function Quote() {
   return (
-    <div className="bg-quote py-12 lg:py-20" style={{ backgroundColor: "var(--primary)", margin: "90px 0" }}>
+    <div className="bg-quote py-12 lg:py-20" style={{ backgroundColor: "var(--secondary)", margin: "90px 0" }}>
       <div className="max-w-[1140px] mx-auto px-4 py-8">
         <div className="flex justify-start">
           <div className="w-full lg:w-1/2">

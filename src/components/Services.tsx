@@ -19,7 +19,7 @@ export default function Services() {
           <h1 className="text-3xl lg:text-4xl font-bold" style={{ fontFamily: "'Roboto Condensed', sans-serif" }}>
             Profesjonelle maletjenester
           </h1>
-          <hr className="w-1/4 mx-auto mt-3 border-2" style={{ borderColor: "var(--secondary)", opacity: 1 }} />
+          <hr className="w-1/4 mx-auto mt-3 border-2" style={{ borderColor: "var(--accent)", opacity: 1 }} />
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {services.map((service, i) => (
@@ -31,7 +31,7 @@ export default function Services() {
                   </div>
                 </div>
                 <h3 className="mt-10 text-xl font-bold">{service.title}</h3>
-                <Link href="/tjenester" className="service-btn btn text-sm no-underline" style={{ color: "var(--secondary)" }}>
+                <Link href="/tjenester" className="service-btn btn text-sm no-underline" style={{ color: "var(--accent)" }}>
                   Se detaljer <BsArrowRight className="inline ml-1" />
                 </Link>
               </div>

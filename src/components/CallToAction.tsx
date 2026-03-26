@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function CallToAction() {
   return (
-    <div className="bg-call-to-action py-12 lg:py-20" style={{ backgroundColor: "var(--primary)", marginTop: "90px" }}>
+    <div className="bg-call-to-action py-12 lg:py-20" style={{ backgroundColor: "var(--secondary)", marginTop: "90px" }}>
       <div className="max-w-[1140px] mx-auto px-4 py-8">
         <div className="flex justify-start">
           <div className="w-full lg:w-1/2">

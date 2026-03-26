@@ -31,23 +31,23 @@ const socialLinks = [
 export default function Footer() {
   return (
     <>
-      <div className="bg-footer text-gray-200 py-12 lg:py-20" style={{ backgroundColor: "var(--dark)" }}>
+      <div className="bg-footer text-gray-200 py-12 lg:py-20" style={{ backgroundColor: "var(--primary)" }}>
         <div className="max-w-[1140px] mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* Get In Touch */}
             <div>
-              <h4 className="text-lg font-bold mb-2" style={{ color: "var(--primary)" }}>Kontakt oss</h4>
-              <hr className="w-1/4 mb-4 border-2" style={{ borderColor: "var(--secondary)", opacity: 1 }} />
+              <h4 className="text-lg font-bold mb-2" style={{ color: "var(--accent)" }}>Kontakt oss</h4>
+              <hr className="w-1/4 mb-4 border-2" style={{ borderColor: "var(--accent)", opacity: 1 }} />
               <p className="mb-4 text-gray-300">Vi er alltid tilgjengelige for å hjelpe deg med ditt neste maleprosjekt.</p>
-              <p className="mb-2 text-gray-300"><FaMapMarkerAlt className="inline mr-3" style={{ color: "var(--primary)" }} />Karl Johans gate 1, Oslo</p>
-              <p className="mb-2 text-gray-300"><FaEnvelope className="inline mr-3" style={{ color: "var(--primary)" }} />info@painter.no</p>
-              <p className="mb-0 text-gray-300"><FaPhoneAlt className="inline mr-3" style={{ color: "var(--primary)" }} />+47 123 45 678</p>
+              <p className="mb-2 text-gray-300"><FaMapMarkerAlt className="inline mr-3" style={{ color: "var(--accent)" }} />Karl Johans gate 1, Oslo</p>
+              <p className="mb-2 text-gray-300"><FaEnvelope className="inline mr-3" style={{ color: "var(--accent)" }} />info@painter.no</p>
+              <p className="mb-0 text-gray-300"><FaPhoneAlt className="inline mr-3" style={{ color: "var(--accent)" }} />+47 123 45 678</p>
             </div>
 
             {/* Services */}
             <div>
-              <h4 className="text-lg font-bold mb-2" style={{ color: "var(--primary)" }}>Våre tjenester</h4>
-              <hr className="w-1/4 mb-4 border-2" style={{ borderColor: "var(--secondary)", opacity: 1 }} />
+              <h4 className="text-lg font-bold mb-2" style={{ color: "var(--accent)" }}>Våre tjenester</h4>
+              <hr className="w-1/4 mb-4 border-2" style={{ borderColor: "var(--accent)", opacity: 1 }} />
               <div className="flex flex-col">
                 {services.map((s, i) => (
                   <a key={i} className="text-gray-300 mb-2 no-underline hover:text-white transition" href="#">
@@ -59,8 +59,8 @@ export default function Footer() {
 
             {/* Quick Links */}
             <div>
-              <h4 className="text-lg font-bold mb-2" style={{ color: "var(--primary)" }}>Hurtiglenker</h4>
-              <hr className="w-1/4 mb-4 border-2" style={{ borderColor: "var(--secondary)", opacity: 1 }} />
+              <h4 className="text-lg font-bold mb-2" style={{ color: "var(--accent)" }}>Hurtiglenker</h4>
+              <hr className="w-1/4 mb-4 border-2" style={{ borderColor: "var(--accent)", opacity: 1 }} />
               <div className="flex flex-col">
                 {quickLinks.map((l) => (
                   <Link key={l.href} href={l.href} className="text-gray-300 mb-2 no-underline hover:text-white transition">
@@ -72,8 +72,8 @@ export default function Footer() {
 
             {/* Newsletter */}
             <div>
-              <h4 className="text-lg font-bold mb-2" style={{ color: "var(--primary)" }}>Nyhetsbrev</h4>
-              <hr className="w-1/4 mb-4 border-2" style={{ borderColor: "var(--secondary)", opacity: 1 }} />
+              <h4 className="text-lg font-bold mb-2" style={{ color: "var(--accent)" }}>Nyhetsbrev</h4>
+              <hr className="w-1/4 mb-4 border-2" style={{ borderColor: "var(--accent)", opacity: 1 }} />
               <form>
                 <div className="flex">
                   <input
@@ -84,7 +84,7 @@ export default function Footer() {
                   <button className="btn btn-primary px-4" type="submit">Meld på</button>
                 </div>
               </form>
-              <h6 className="mt-4 mb-3 text-sm font-bold" style={{ color: "var(--primary)" }}>Følg oss</h6>
+              <h6 className="mt-4 mb-3 text-sm font-bold" style={{ color: "var(--accent)" }}>Følg oss</h6>
               <div className="flex gap-2">
                 {socialLinks.map(({ icon: Icon, href }, i) => (
                   <a
@@ -103,7 +103,7 @@ export default function Footer() {
       </div>
 
       {/* Copyright */}
-      <div className="py-4" style={{ backgroundColor: "var(--primary)" }}>
+      <div className="py-4" style={{ backgroundColor: "var(--secondary)" }}>
         <div className="max-w-[1140px] mx-auto px-4">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="mb-0 text-center md:text-left" style={{ color: "var(--dark)" }}>

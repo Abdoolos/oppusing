@@ -37,7 +37,6 @@ export default function RootLayout({
   return (
     <html lang="no" className={`${roboto.variable} ${robotoCondensed.variable} ${playfair.variable}`}>
       <body className="min-h-screen" style={{ fontFamily: "'Roboto', sans-serif" }}>
-        <Topbar />
         <Navbar />
         {children}
         <Footer />

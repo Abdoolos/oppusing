@@ -7,7 +7,7 @@ interface PageHeroProps {
 
 export default function PageHero({ title, breadcrumbs }: PageHeroProps) {
   return (
-    <div className="bg-hero py-12 lg:py-20" style={{ backgroundColor: "var(--primary)", marginBottom: "90px" }}>
+    <div className="bg-hero py-12 lg:py-20" style={{ backgroundColor: "var(--secondary)", marginBottom: "90px" }}>
       <div className="max-w-[1140px] mx-auto px-4 py-12">
         <div className="flex justify-start">
           <div className="w-full lg:w-2/3 text-center lg:text-left">

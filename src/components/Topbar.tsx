@@ -5,7 +5,7 @@ import { BsTelephone, BsEnvelope } from "react-icons/bs";
 
 export default function Topbar() {
   return (
-    <div className="hidden lg:block" style={{ backgroundColor: "var(--primary)" }}>
+    <div className="hidden lg:block" style={{ backgroundColor: "var(--secondary)" }}>
       <div className="max-w-[1140px] mx-auto px-4">
         <div className="flex flex-wrap items-center">
           <div className="w-1/2 text-left mb-0">
@@ -13,13 +13,13 @@ export default function Topbar() {
               <a
                 className="py-2 pr-3 text-dark no-underline"
                 href="tel:+4712345678"
-                style={{ borderRight: "1px solid rgba(47,42,37,0.2)", color: "var(--dark)" }}
+                style={{ borderRight: "1px solid rgba(42,42,42,0.2)", color: "var(--dark)" }}
               >
-                <BsTelephone className="inline mr-2" style={{ color: "var(--secondary)" }} />
+                <BsTelephone className="inline mr-2" style={{ color: "var(--accent)" }} />
                 +47 123 45 678
               </a>
               <a className="py-2 px-3 no-underline" href="mailto:info@painter.no" style={{ color: "var(--dark)" }}>
-                <BsEnvelope className="inline mr-2" style={{ color: "var(--secondary)" }} />
+                <BsEnvelope className="inline mr-2" style={{ color: "var(--accent)" }} />
                 info@painter.no
               </a>
             </div>
@@ -31,13 +31,13 @@ export default function Topbar() {
                   key={i}
                   className="py-2 px-3 no-underline"
                   href="#"
-                  style={{ borderRight: "1px solid rgba(47,42,37,0.2)", color: "var(--dark)" }}
+                  style={{ borderRight: "1px solid rgba(42,42,42,0.2)", color: "var(--dark)" }}
                 >
-                  <Icon style={{ color: "var(--secondary)" }} />
+                  <Icon style={{ color: "var(--accent)" }} />
                 </a>
               ))}
               <a className="py-2 pl-3 no-underline" href="#" style={{ color: "var(--dark)" }}>
-                <FaYoutube style={{ color: "var(--secondary)" }} />
+                <FaYoutube style={{ color: "var(--accent)" }} />
               </a>
             </div>
           </div>

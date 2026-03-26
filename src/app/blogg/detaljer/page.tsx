@@ -80,7 +80,7 @@ export default function BlogDetailPage() {
               </div>
 
               {/* Comment Form */}
-              <div className="p-8" style={{ backgroundColor: "var(--primary)" }}>
+              <div className="p-8" style={{ backgroundColor: "var(--secondary)" }}>
                 <h3 className="text-xl font-bold mb-4">Legg igjen en kommentar</h3>
                 <form>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -113,7 +113,7 @@ export default function BlogDetailPage() {
               {/* Categories */}
               <div className="mb-8">
                 <h3 className="text-xl font-bold mb-4">Kategorier</h3>
-                <div className="flex flex-col p-4" style={{ backgroundColor: "var(--primary)" }}>
+                <div className="flex flex-col p-4" style={{ backgroundColor: "var(--secondary)" }}>
                   {categories.map((cat, i) => (
                     <a key={i} href="#" className="text-lg font-bold mb-4 last:mb-0 no-underline" style={{ color: "var(--dark)" }}>
                       <FaAngleRight className="inline mr-2" />{cat}
@@ -125,7 +125,7 @@ export default function BlogDetailPage() {
               {/* Recent Posts */}
               <div className="mb-8">
                 <h3 className="text-xl font-bold mb-4">Nylige innlegg</h3>
-                <div className="p-4" style={{ backgroundColor: "var(--primary)" }}>
+                <div className="p-4" style={{ backgroundColor: "var(--secondary)" }}>
                   {recentPosts.map((post, i) => (
                     <div key={i} className={`flex ${i < recentPosts.length - 1 ? "mb-3" : ""}`}>
                       <Image src={post.image} alt={post.title} width={100} height={100} className="object-cover flex-shrink-0" style={{ width: 100, height: 100 }} />
@@ -157,7 +157,7 @@ export default function BlogDetailPage() {
               {/* Plain Text */}
               <div>
                 <h3 className="text-xl font-bold mb-4">Om oss</h3>
-                <div className="text-center p-8" style={{ backgroundColor: "var(--primary)" }}>
+                <div className="text-center p-8" style={{ backgroundColor: "var(--secondary)" }}>
                   <p style={{ color: "var(--dark)" }}>
                     Painter er et profesjonelt malerfirma med lang erfaring i det norske markedet. Vi tilbyr kvalitetsarbeid til konkurransedyktige priser.
                   </p>
